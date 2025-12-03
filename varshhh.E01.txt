@@ -1,0 +1,46 @@
+﻿Created By Exterro® FTK® Imager 8.2.0.26 
+
+Case Information: 
+Acquired using: ADI8.2.0.26
+Case Number:  
+Evidence Number:  
+Unique Description: 
+Examiner:  
+Notes:  
+
+--------------------------------------------------------------
+
+Information for C:\Users\yatha\Downloads\varshhh:
+
+Physical Evidentiary Item (Source) Information:
+[Device Info]
+ Source Type: Physical
+[Drive Geometry]
+ Cylinders: 12
+ Tracks per Cylinder: 255
+ Sectors per Track: 63
+ Bytes per Sector: 512
+ Sector Count: 204,800
+[Physical Drive Information]
+ Drive Model: Microsoft Virtual Disk
+ Drive Interface Type: SCSI
+ Removable drive: False
+ Source data size: 100 MB
+ Sector count:    204800
+[Computed Hashes]
+ MD5 checksum:    25a886ad202d1ae8cd8639afa0e3eaec
+ SHA1 checksum:   ea709e57257739342017a65d5a7e5d7aec76ee86
+
+Image Information:
+ Acquisition started:   Wed Dec  3 13:56:43 2025
+ Acquisition finished:  Wed Dec  3 13:56:44 2025
+ Segment list:
+  C:\Users\yatha\Downloads\varshhh.E01
+ COMPUTED HASH :  25a886ad202d1ae8cd8639afa0e3eaec
+ COMPUTED HASH :  ea709e57257739342017a65d5a7e5d7aec76ee86
+
+Image Verification Results:
+ Verification started:  Wed Dec  3 13:56:44 2025
+ Verification finished: Wed Dec  3 13:56:45 2025
+ MD5 checksum:    25a886ad202d1ae8cd8639afa0e3eaec : verified
+ SHA1 checksum:   ea709e57257739342017a65d5a7e5d7aec76ee86 : verified
